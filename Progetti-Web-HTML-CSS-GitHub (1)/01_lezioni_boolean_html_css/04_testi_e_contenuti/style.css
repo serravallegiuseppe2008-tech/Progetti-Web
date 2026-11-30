@@ -1,0 +1,51 @@
+/* #SELETTORE{
+  proprieta: valore;
+  proprieta: valore;
+} */
+
+#saluto{
+  color: red;
+}
+
+#saluto2{
+  color: green;
+}
+
+/* Oppure: (senza #) tag{
+ /Users/giu/Documents/corso boolean 4/style.css
+  proprieta: valore;
+} */
+
+#speciale{
+  color: red;
+}
+#speciale2{
+  color: green;
+}
+
+/* bisogna sempre mettere #
+prima di ogni selettore */
+
+.speciale3{
+  color: red;
+}
+
+/* .selettore{
+    proprieta: valore;
+  } */
+
+/* proprieta:
+background: imposta lo sfondo dell'elemento
+color: imposta il colore del testo
+width: imposta la larghezza del contenuto di blocco
+height: imposta l'altezza del contenuto del blocco
+border: imposta il colore e lo stile del bordo */
+
+#select{
+  color: red;
+  font-size: 30px;
+  background-color: yellow;
+  border: 5px solid green
+}
+
+/* dati su w3school */

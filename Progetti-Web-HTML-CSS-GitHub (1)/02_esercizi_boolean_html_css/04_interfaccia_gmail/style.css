@@ -1,0 +1,73 @@
+body{
+    background-image: url('https://static.vecteezy.com/ti/foto-gratuito/p1/2200357-legno-texture-per-sfondo-gratuito-foto.jpg');
+    color: white;
+}
+
+.conteiner{
+    width: 1000px;
+    margin:auto
+}
+
+.logo{
+    width: 100px;
+}
+
+.logo1{
+    font-size: 25px;
+    display: inline-block;
+}
+
+#selezione{
+    color: red;
+    background-color: orange;
+    border-radius: 50%;
+    padding: 5px;
+}
+
+.row-left{
+    display: inline-block;
+    width: 30%;
+}
+
+.row-right{
+    display: inline-block;
+    width: 68%;
+}
+
+.row{
+    background-color: orange;
+}
+
+.row3{
+    background-color: red;
+}
+
+.row5{
+    background-color: blue;
+}
+
+footer{
+    text-align: center;
+}
+
+#logo{
+    font-size: 25px;
+}
+
+#hr1{
+    color: red;
+    background-color: red;
+    height: 10px;
+}
+
+#hr2{
+    color: blue;
+    background-color: blue;
+    height: 10px;
+}
+
+#hr3{
+    color: orange;
+    background-color: orange;
+    height: 10px;
+}

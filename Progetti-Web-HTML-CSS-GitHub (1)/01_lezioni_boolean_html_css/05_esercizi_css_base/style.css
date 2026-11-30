@@ -1,0 +1,16 @@
+h1{
+  font-family: Arial;
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 18px;
+  text-align: center;
+  text-decoration: underline;
+}
+/*
+font-family = cambia il carattere
+font-size = grandezza del testo
+font-weight = spessore
+line-height = altezza della riga
+text-align = allineamento del testo
+text-decoration = modifica il testo ad
+esempio sottolinearlo */

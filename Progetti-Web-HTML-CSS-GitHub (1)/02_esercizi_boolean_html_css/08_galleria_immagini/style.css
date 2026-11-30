@@ -1,0 +1,44 @@
+.square{
+  height: 200px;
+  width: 200px;
+  width: calc(100% / 3 - 33px);
+}
+
+.square.blue{
+  width: 100%;
+  height: 100%;
+}
+.somma{
+  font-size: 50px;
+  border-top: 1px solid black;
+}
+
+a{
+  text-decoration: none;
+}
+
+.title{
+  padding-bottom: 20px;
+  margin: 10px 0;
+  font-weight: bold;
+  border-bottom: 1px solid gray;
+}
+
+.title a{
+  float: right;
+  font-size: 20px;
+}
+
+.title{
+  font-size: 25px;
+}
+
+.album{
+  margin: 10px;
+  float: left;
+  width: calc(100% / 3 - 20px);
+}
+
+.text{
+  font-size: 20px;
+}

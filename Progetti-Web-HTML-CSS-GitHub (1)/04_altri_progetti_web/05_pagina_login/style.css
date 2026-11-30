@@ -1,0 +1,82 @@
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+.left-half,
+.right-half {
+    width: 50%;
+}
+
+.left-half {
+    background-color: rgb(0, 110, 255);
+}
+
+.right-half {
+    background-color: skyblue;
+    text-align: center;
+}
+
+.image{
+    margin-top: 100px;
+}
+
+h1{
+    text-align: center;
+    text-decoration: overline;
+    position: relative;
+    top: 100px;
+    color: white;
+}
+
+label{
+    margin-left: 50px;
+    margin-right: 50px;
+    text-decoration: overline;
+    color: white;
+    font-family: "Times New Roman", Times, serif;
+}
+
+form {
+    display: flex;
+    margin-top: 15%;
+    margin-left: 5px;
+    margin-right: 5px;
+    width: 100%;
+    flex-direction: column;
+    justify-content: center;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"] {
+    margin: 15px;
+    background-color: white;
+    margin-left: 50px;
+    margin-right: 50px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 5px solid rgb(124, 214, 13);
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    font-family: "Lucida Console", "Courier New", monospace;
+}
+
+input[type="submit"] {
+    background-color: yellowgreen;
+    color: #181818;
+    margin-right: 90px;
+    margin-left: 90px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: "Lucida Console", "Courier New", monospace;
+}
+
+input[type="submit"]:hover {
+    background-color: #3e8e41;
+}
+
+.content{
+    margin-top: 25%;
+}

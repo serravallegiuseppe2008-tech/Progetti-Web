@@ -1,0 +1,43 @@
+body{
+    background-image: url('https://img.freepik.com/premium-vector/light-blue-watercolor-acrylic-marble-backgound-vector-abstract-alcohol-liquid-texture-pastel-color_548264-329.jpg?w=2000');
+}
+
+header{
+    text-align: center;
+}
+
+.speciale{
+    text-align: center;
+    font-size:  50px;
+    color: red;
+}
+
+nav{
+    text-align: center;
+}
+
+.speciale1{
+    color: lightblue;
+    text-decoration: underline;
+    text-align: center;
+}
+
+main{
+    text-align: center;
+}
+
+.speciale5{
+    color: black;
+    font-size: 20px;
+}   
+
+.speciale6{
+    color: black;
+    font-size: 20px;
+}   
+
+footer{
+    text-align: right;
+    text-decoration: underline;
+}
+

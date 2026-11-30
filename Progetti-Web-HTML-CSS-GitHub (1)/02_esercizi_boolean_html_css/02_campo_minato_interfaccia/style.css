@@ -1,0 +1,108 @@
+/* CSS reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* Regole Generiche */
+
+body{
+    padding: 16px;
+    line-height: 1;
+    color: rgb(0, 23, 50);
+    background-color: rgb(216, 238, 232);
+    font-family: 'Darker Grotesque', sans-serif;
+}
+
+.game-conteiner{
+    width: 484px;
+}
+
+/* Pannello di gioc */
+
+h1{
+    font-size: 40px;
+}
+.score{
+    font-size: 32px;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Tabellone di Gioco */
+
+.game-board{
+    border: 2px solid rgb(0, 23, 50);
+    position: relative;
+}
+
+.grid{
+    height: 480px;
+    width: 480px;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-start;
+}
+
+.celle{
+    height: 48px;
+    width: 48px;
+}
+
+.celle-clicked{
+    background-color: rgb(157, 197, 199);
+}
+
+.celle-bomb{
+    background-color:orange;
+    background-image: url('bomb-pixel-art-32-bit-600nw-2181517063.webp');
+    background-size: contain;
+}
+
+.celle-dark{
+    background-color:rgb(203, 224, 199); 
+}
+
+/* Screen end game */
+
+.end-game-screen{
+    position: absolute;
+    background-color: rgba(241, 117, 78, 0.6);
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.win{
+    background-color: rgba(78, 241, 187, 0.5);
+}
+
+.end-game-text{
+    font-family: 'Honk', system-ui;
+    font-size: 65px;
+    margin-bottom: 26px;
+}
+
+.play-again{
+    border: 2px solid rgb(0, 23, 50);
+    font-size: 25px;
+    text-transform: uppercase;
+    font-family: 'Sixtyfour', sans-serif;
+    padding: 5px 20px 5px 20px;
+    cursor: pointer;
+}
+
+.play-again:hover{
+    background-color: rgb(203, 224, 221);
+}
+
+.hidden{
+    display: none;
+}
+

@@ -1,0 +1,70 @@
+/* CSS reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Regole Generiche */
+
+body {
+    padding: 16px;
+    width: 500px;
+    height: 600px;
+    line-height: 1;
+    color: rgb(0, 23, 50);
+    font-family: 'Darker Grotesque', sans-serif;
+}
+
+.game-conteiner {
+    width: 484px;
+    height: 600px;
+}
+
+/* Pannello di gioc */
+
+h1 {
+    font-size: 40px;
+}
+
+.score {
+    font-size: 32px;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Tabellone di Gioco */
+
+.game-board {
+    border: 2px solid rgb(0, 23, 50);
+    position: relative;
+    background-image: url('za1WEb.jpg');
+    opacity: 0.7;
+}
+
+.grid {
+    height: 528px;
+    width: 480px;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-start;
+}
+
+.celle {
+    height: 48px;
+    width: 48px;
+    opacity: 0.6;
+    background-color: rgb(237, 241, 242);
+}
+
+.celle-dark{
+    height: 48px;
+    width: 48px;
+    opacity: 0.7;
+    background-color: rgb(99, 198, 232)
+}
+
+.celle-bomb {
+    background-image: url('png-transparent-poke-ball-pixel-art-pokemon-pixelmon-lapis-theme-text-rectangle-pokemon.png');
+    background-size: contain;
+}

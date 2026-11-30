@@ -1,0 +1,101 @@
+body{
+  background-color: lightgray;
+}
+
+#container{
+  width: 1000px;
+  margin: auto;
+  border: 1px solid black;
+  background-color: white;
+  text-align: center;
+}
+
+.item{
+  width: 300px;
+  height: 275px;
+  position: relative;
+  display: inline-block;
+}
+
+.item > img{
+  width: 100%;
+}
+
+.item > .discount{
+  position: absolute;
+  width: 40px;
+  line-height: 20px;
+  top: 0;
+  right: 0;
+  background-color: red;
+  text-align: center;
+}
+
+#special-item{
+  background-image: url('https://www.sgelectronics.net/media-sgorta2018/uploads/2018/04/741140.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+.item > img{
+  width: 100%
+
+}
+
+.discount1{
+  position: absolute;
+  width: 40px;
+  line-height: 20px;
+  top: 0;
+  right: 0;
+  background-color: red;
+  text-align: center;
+}
+
+.discount2{
+  position: absolute;
+  width: 40px;
+  line-height: 20px;
+  top: 0;
+  right: 0;
+  background-color: yellow;
+  text-align: center;
+
+}.discount3{
+  position: absolute;
+  width: 40px;
+  line-height: 20px;
+  top: 0;
+  right: 0;
+  background-color: greenyellow;
+  text-align: center;
+
+}.discount4{
+  position: absolute;
+  width: 40px;
+  line-height: 20px;
+  top: 0;
+  right: 0;
+  background-color: gold;
+  text-align: center;
+}
+
+.discount5{
+  position: absolute;
+  width: 40px;
+  line-height: 20px;
+  top: 0;
+  right: 0;
+  background-color: rgb(47, 167, 242);
+  text-align: center;
+}
+
+.discount6{
+  position: absolute;
+  width: 40px;
+  line-height: 20px;
+  top: 0;
+  right: 0;
+  background-color: orchid;
+  text-align: center;
+}

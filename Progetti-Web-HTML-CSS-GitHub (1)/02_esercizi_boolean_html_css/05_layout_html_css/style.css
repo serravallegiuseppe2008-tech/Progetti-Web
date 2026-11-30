@@ -1,0 +1,58 @@
+body{
+    background-color: green;
+}
+
+.conteiner{
+    height: 350px;
+    width: 550px;
+    border: 1px solid black;
+    margin: 1px;
+    background-color: yellow;
+    position: relative;
+    display: inline-block;
+}
+
+.red {
+    width: 50px;
+    height: 50px;
+    background-color: red;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+  }
+
+  .red1{
+    width: 50px;
+    height: 50px;
+    background-color: red;
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+
+  .conteiner1{
+    height: 350px;
+    width: 550px;
+    border: 1px solid black;
+    margin: 1px;
+    background-color: yellow;
+    display: inline-block;
+}
+  
+  .blue{
+    width: 50px;
+    height: 50px;
+    background-color: blue;
+  }
+
+  .blue1{
+    width: 50px;
+    height: 50px;
+    background-color: blue;
+    position: relative;
+    margin: 3px;
+    left: 2px;
+  }
+
+
+  

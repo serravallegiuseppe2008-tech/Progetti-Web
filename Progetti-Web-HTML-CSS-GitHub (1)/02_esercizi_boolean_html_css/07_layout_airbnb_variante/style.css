@@ -1,0 +1,56 @@
+.background1{
+    background-image: url('https://www.travelandleisure.com/thmb/_3nQ1ivxrnTKVphdp9ZYvukADKQ=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/amsterdam-nl-AMSTERDAMTG0521-6d2bfaac29704667a950bcf219680640.jpg');
+    height: 100vh;
+    margin: 10px;
+    position: relative;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.text1{
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  font-size: 50px;
+  transform: translate(-50%, -50%);
+  color: red;
+  background-color: rgba(10, 73, 220, 0.7);
+
+}
+
+.background2{
+    background-image: url('https://travellersworldwide.com/wp-content/uploads/2022/06/shutterstock_667548661.png.webp');
+    height: 100vh;
+    position: relative;
+    margin-left: 0;
+    margin-right: 0;
+}
+.text2{
+     position: absolute;
+     left: 50%;
+     top: 50%;
+     font-size: 50px;
+     color: red;
+     background-color: rgba(10, 73, 220, 0.7);
+     margin: 10px;
+}
+
+.background3{
+    background-image: url('https://blog-www.pods.com/wp-content/uploads/2019/04/MG_1_1_New_York_City-1.jpg');
+    height: 100vh;
+    margin: 10px;
+    position: relative;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.text3{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    font-size: 50px;
+    transform: translate(-50%, -50%);
+    color: red;
+    background-color: rgba(10, 73, 220, 0.7);
+    margin: 10px;
+}
